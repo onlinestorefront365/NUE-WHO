@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="network_locked_contact_cct">پاڵپشتی بەکاربەری Comcast Business</string>
+<string name="network_locked_desc_phone">ناتوانرێت تەلەفۆنەکەت چالاک بکرێت لە ئێستادا لەسەر تۆڕێکی تری دابینکەری خزمەتگوزاری. بۆ یارمەتی، پەیوەندی بکە بە %s.</string>
+<string name="network_locked_desc_tablet">ناتوانرێت تابلێتەکەت چالاک بکرێت لە ئێستادا لەسەر تۆڕێکی تری دابینکەری خزمەتگوزاری. بۆ یارمەتی، پەیوەندی بکە بە %s.</string>
+</resources>

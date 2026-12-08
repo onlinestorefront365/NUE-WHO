@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:theme="@style/Theme.AppCompat.DayNight" android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent">
+	<fragment android:theme="@style/Theme.AppCompat.DayNight" android:name="com.samsung.ssu.lock.SsuKeystringFragment" android:id="@id/my_keystring_fragment" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<plurals name="ssu_temp_unlock_notify_carrier_msg_la"><item quantity="other">ต้องอัปเดตการตั้งค่าผู้ให้บริการของโทรศัพท์ หากโทรศัพท์ของคุณไม่ได้รับการอัปเดตใน %d วัน คุณจะไม่สามารถโทรออก, ส่งข้อความ หรือใช้ข้อมูลมือถือได้</item><item quantity="zero">N/A</item><item quantity="one">N/A</item><item quantity="two">N/A</item><item quantity="few">N/A</item><item quantity="many">N/A</item></plurals>
+<plurals name="ssu_temp_unlock_notify_carrier_msg_tablet_la"><item quantity="other">ต้องอัปเดตการตั้งค่าผู้ให้บริการของแท็บเล็ต หากแท็บเล็ตของคุณไม่ได้รับการอัปเดตใน %d วัน คุณจะไม่สามารถโทรออก, ส่งข้อความ หรือใช้ข้อมูลมือถือได้</item><item quantity="zero">N/A</item><item quantity="one">N/A</item><item quantity="two">N/A</item><item quantity="few">N/A</item><item quantity="many">N/A</item></plurals>
+</resources>

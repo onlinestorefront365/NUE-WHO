@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<item type="interpolator" name="dummy_ae_0">false</item>
+<item type="interpolator" name="dummy_ae_1">false</item>
+<item type="interpolator" name="dummy_ae_2">false</item>
+<item type="interpolator" name="dummy_ae_8">false</item>
+<item type="interpolator" name="dummy_ae_9">false</item>
+<item type="interpolator" name="dummy_ae_b">false</item>
+<item type="interpolator" name="dummy_ae_c">false</item>
+<item type="interpolator" name="dummy_ae_d">false</item>
+<item type="interpolator" name="dummy_ae_e">false</item>
+<item type="interpolator" name="dummy_ae_f">false</item>
+<item type="interpolator" name="dummy_ae_10">false</item>
+<item type="interpolator" name="dummy_ae_11">false</item>
+<item type="interpolator" name="dummy_ae_12">false</item>
+<item type="interpolator" name="dummy_ae_16">false</item>
+<item type="interpolator" name="dummy_ae_17">false</item>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android" android:theme="@style/AppPreferenceTheme">
+	<androidx.preference.Preference android:title="@string/ssu_status_title" android:key="ssu_status" />
+	<androidx.preference.Preference android:title="@string/ssu_reset_title" android:key="ssu_reset" android:summary="@string/ssu_reset_summary" />
+</androidx.preference.PreferenceScreen>
